@@ -54,9 +54,11 @@
 
     <div class="case-split">
       <div class="case-text">
-        <p class="lede">A 2D action platformer built from scratch in C++17 and SDL3. No engine, no shortcuts.</p>
-        <p>Everything is hand-written: the game loop, input, rendering, audio, asset loading, and collision. Levels are TMX files, so a level is data rather than code.</p>
-        <p>Movement resolves one axis at a time, actors first and level geometry second, so the player cannot be pushed through a wall. A quadtree keeps collision from testing every object against every tile.</p>
+        <p class="lede">A 2D action platformer built from scratch in C++17 and SDL3.</p>
+        <p>Following several tutorials and adapting some systems from my other projects, I wrote the game loop, input, rendering, audio, asset loading, and collision without the help of a game engine. The main goal was to learn the low-level algorithms, techniques, and optimisations that game engines 
+          that game engines typically abstract away.</p>
+        <p>Levels are parsed from TMX files, so a level is data rather than code.</p>
+        <p>Movement resolves one axis at a time, actors first and level geometry second, so the player cannot be pushed through a wall. A quadtree was implemented for braod-phase collision testing to avoid testing every object against every tile.</p>
         <hr class="case-rule">
         <h2 class="case-features-title">Features</h2>
         <ul class="case-features">
@@ -75,7 +77,7 @@
 
       <div class="case-media">
         <div class="case-video">
-          <video controls preload="metadata" playsinline poster="../assets/img/2dshooter.jpg" aria-label="2D-Shooter gameplay">
+          <video controls preload="metadata" playsinline poster="../assets/img/2d-shooter.png" aria-label="2D-Shooter gameplay">
             <source src="../assets/video/2d-shooter.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
@@ -83,9 +85,9 @@
       </div>
 
       <div class="case-shots">
-        <img class="case-shot" src="../assets/img/2d-shooter-shot-01.jpg" alt="2D-Shooter gameplay with the debug overlay" width="1600" height="900" loading="lazy">
-        <img class="case-shot" src="../assets/img/2d-shooter-shot-02.jpg" alt="2D-Shooter city level" width="1600" height="720" loading="lazy">
-        <img class="case-shot" src="../assets/img/2d-shooter-shot-03.jpg" alt="2D-Shooter player jumping" width="1066" height="600" loading="lazy">
+        <img class="case-shot" src="../assets/img/2d-shooter-shot-01.png" alt="2D-Shooter city level" width="2559" height="1273" loading="lazy">
+        <img class="case-shot" src="../assets/img/2d-shooter-shot-02.png" alt="2D-Shooter higher level" width="1600" height="720" loading="lazy">
+        <img class="case-shot" src="../assets/img/2d-shooter-shot-03.png" alt="2D-Shooter gameplay with the debug overlay" width="2559" height="1282" loading="lazy">
       </div>
     </div>
 

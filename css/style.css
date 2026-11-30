@@ -34,7 +34,7 @@
   --text: var(--foreground);
   --muted: var(--muted-foreground);
   --muted-2: #7c7c81;
-  --line: rgba(var(--text-rgb), 0.12);
+  --line: rgba(var(--text-rgb), 0.2);
   --line-strong: rgba(var(--text-rgb), 0.26);
   --brand: var(--primary);
   --green: var(--accent);
@@ -2497,7 +2497,7 @@ ol {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   border: 1px solid var(--line);
   background: var(--well);
