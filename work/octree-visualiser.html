@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Octree Visualiser — Renee Chin</title>
+  <meta name="description" content="Octree Visualiser: a C++20 octree for 3D spatial partitioning, with a live raylib window showing the cell the player occupies and the boxes it stores.">
+  <meta name="theme-color" content="#0e0d12">
+  <meta property="og:title" content="Octree Visualiser — Renee Chin">
+  <meta property="og:description" content="Octree Visualiser: a C++20 octree for 3D spatial partitioning, with a live raylib window showing the cell the player occupies and the boxes it stores.">
+  <meta property="og:image" content="../assets/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="project-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="../index.html" aria-label="Renee Chin — home">
+      <span class="brand-mark">RC</span>
+      <span>
+        <span class="brand-name">Renee Chin</span>
+        <span class="brand-role">Gameplay Programmer</span>
+      </span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../work.html" aria-current="page">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="status" href="../index.html#contact"><span class="status-dot"></span>Open to work</a>
+      <a class="btn btn--small" href="../assets/Renee_Chin_Resume.pdf" download>Résumé <span class="btn-icon">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="case-hero">
+      <p class="eyebrow">Project / 04 · Systems &amp; visualisation</p>
+      <h1 class="case-title">Octree Visualiser</h1>
+      <dl class="case-meta">
+        <div><dt>Role</dt><dd>Solo</dd></div>
+        <div><dt>Language</dt><dd>C++20</dd></div>
+        <div><dt>Library</dt><dd>raylib 6</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Code</dt><dd>github.com/buggycww/octree-visualiser</dd></div>
+      </dl>
+    </header>
+
+    <div class="case-split">
+        <div class="case-text">
+            <p class="lede">A C++ octree for 3D spatial partitioning, with a live raylib visualiser of entries and subdivisions.</p>
+            <p>An octree partitions 3D space by subdividing a cell into eight children once it holds more than its capacity. Unlike the quadtree, which stores points, this version stores full 3D AABBs. Boxes are placed in the deepest node that fully contains them, while boxes crossing cell boundaries stay in the parent.</p>
+            <p>AABB::contains uses half-open intervals — [x, x + w) — on all three axes, so a box that fits an octant belongs to exactly one child. Entries are stored using uint32_t ids rather than pointers, keeping the octree independent of game objects and their types.</p>
+            <hr class="case-rule">
+            <h2 class="case-features-title">Features</h2>
+            <ul class="case-features">
+                <li>3D octree — insert, query, remove, and clear</li>
+                <li>Eight children per split, with entries redistributed on subdivision</li>
+                <li>Full 3D AABBs, including boxes that cross cell boundaries</li>
+                <li>Half-open intervals on all three axes</li>
+                <li>Query pruning that skips whole subtrees</li>
+                <li>Decoupled spatial index using uint32_t ids</li>
+                <li>Live 3D view of the active node, its entries, its ancestors</li>
+                <li>Third-person controls — move, jump, orbit, tilt, and zoom</li>
+            </ul>
+            <div class="case-links">
+                <a class="btn btn--primary" href="https://github.com/buggycww/octree-visualiser" target="_blank" rel="noopener">Source code on GitHub <span class="btn-icon">↗</span></a>
+                <a class="btn" href="../work.html">All projects <span class="btn-icon">←</span></a>
+            </div>
+        </div>
+
+        <div class="case-media">
+            <div class="case-video">
+                <img src="../assets/video/octree-visualiser.gif"
+                     alt="Octree visualiser"
+                     aria-label="octree visualiser">
+            </div>
+        </div>
+
+        <div class="case-shots">
+            <img class="case-shot" src="../assets/img/octree-shot-01.jpg" alt="A depth-3 octree cell" width="1906" height="1072" loading="lazy">
+            <img class="case-shot" src="../assets/img/octree-shot-02.jpg" alt="A depth-2 octree cell" width="1906" height="1072" loading="lazy">
+            <img class="case-shot" src="../assets/img/octree-shot-03.jpg" alt="A depth-0 octree cell" width="1906" height="1072" loading="lazy">
+        </div>
+    </div>
+
+    <div class="case-next">
+      <div>
+        <p>Next project / 05</p>
+        <a href="everything-is-against-you.html">Everything is Against You →</a>
+      </div>
+      <a class="project-arrow" href="everything-is-against-you.html" aria-label="Next project: Everything is Against You">↗</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-mark">© 2026 Renee Chin</span>
+    <span>Designed &amp; built from scratch</span>
+    <a class="footer-top" href="#top">Back to top <span>↑</span></a>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

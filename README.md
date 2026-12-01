@@ -42,7 +42,8 @@ portfolio/
 │  ├─ veils-of-forgotten-power.html    project 09
 │  ├─ quadtree-visualiser.html         project 10
 │  ├─ linkedlist-visualiser.html       project 11
-│  └─ warrior-rpg.html                 project 12
+│  ├─ warrior-rpg.html                 project 12
+│  └─ octree-visualiser.html           project 13
 ├─ css/style.css                       the whole design system
 ├─ js/
 │  ├─ main.js                          nav, ticker, reveal, filters, video fallback
@@ -137,7 +138,8 @@ previews do not reliably resolve relative image paths.
 - Warrior RPG has no captures yet, so its three image slots are placeholders. The card and the copy
   come from the real GAS source.
 - The unannounced multiplayer FPS is not on the site. It stays on the résumé only.
-- The homepage shows six selected projects; `work.html` lists all twelve.
+- Octree Visualiser's stills are frames cropped from the demo GIF in its source repository.
+- The homepage shows six selected projects; `work.html` lists the full archive.
 
 ## Contact
 

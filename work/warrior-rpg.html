@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Warrior RPG — Renee Chin</title>
-  <meta name="description" content="Warrior RPG: a third-person action RPG in Unreal Engine 5 and C++, built on the Gameplay Ability System.">
+  <title>RPG Warrior — Renee Chin</title>
+  <meta name="description" content="RPG Warrior: a third-person action RPG in Unreal Engine 5 and C++, built on the Gameplay Ability System.">
   <meta name="theme-color" content="#0e0d12">
-  <meta property="og:title" content="Warrior RPG — Renee Chin">
-  <meta property="og:description" content="Warrior RPG: a third-person action RPG in Unreal Engine 5 and C++, built on the Gameplay Ability System.">
+  <meta property="og:title" content="RPG Warrior — Renee Chin">
+  <meta property="og:description" content="RPG Warrior: a third-person action RPG in Unreal Engine 5 and C++, built on the Gameplay Ability System.">
   <meta property="og:image" content="../assets/og.jpg">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/style.css">
@@ -41,52 +41,63 @@
 
   <main id="main">
     <header class="case-hero">
-      <p class="eyebrow">Project / 12 · Solo personal project</p>
-      <h1 class="case-title">Warrior RPG</h1>
+      <p class="eyebrow">Project / 10 · Personal learning project</p>
+      <h1 class="case-title">RPG Warrior</h1>
       <dl class="case-meta">
         <div><dt>Role</dt><dd>Solo programming</dd></div>
         <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
-        <div><dt>Stack</dt><dd>C++ · GAS · Niagara</dd></div>
+        <div><dt>Tools</dt><dd>C++ · GAS</dd></div>
         <div><dt>Year</dt><dd>2026</dd></div>
         <div><dt>Code</dt><dd>github.com/buggycww/RPG-Warrior</dd></div>
       </dl>
     </header>
 
-    <div class="case-split case-split--no-video">
-      <div class="case-text">
-        <p class="lede">A third-person action RPG in Unreal Engine 5, built on the Gameplay Ability System. Abilities, attributes, and damage are all data.</p>
-        <p>Every attack is a gameplay ability. Every stat is an attribute. Every damage number is an execution calculation that reads both combatants, then scales by where you are in the combo. Enemies run through the same pipeline as the player.</p>
-        <p>It is also the project that taught me the cost of ordering: when a montage fires, when a notify turns weapon collision on, and when the effect lands decide whether a hit feels responsive or floaty.</p>
-        <hr class="case-rule">
-        <h2 class="case-features-title">Features</h2>
-        <ul class="case-features">
-          <li>Light and heavy axe attacks, chainable into combo strings</li>
-          <li>Attribute set — health, rage, attack power, defense power, damage taken</li>
-          <li>Damage execution calculation with per-combo scaling</li>
-          <li>Equip and unequip abilities, weapon spawning, collision toggled by animation notifies</li>
-          <li>Enemy AI — behaviour tree, blackboard, custom tasks and services</li>
-          <li>Hit pause, camera shake, and hit reactions</li>
-          <li>Data assets and linked animation layers</li>
-        </ul>
-        <div class="case-links">
-          <a class="btn btn--primary" href="https://github.com/buggycww/RPG-Warrior" target="_blank" rel="noopener">Source code on GitHub <span class="btn-icon">↗</span></a>
-          <a class="btn" href="../work.html">All projects <span class="btn-icon">←</span></a>
+    <div class="case-split">
+        <div class="case-text">
+            <p class="lede">A third-person action RPG prototype built in Unreal Engine 5.6, C++, and GAS.</p>
+            <p>Built by following Unreal Engine tutorials with some personal modifications. The project uses gameplay abilities, effects, and attributes to handle combat.</p>
+            <p>Damage is calculated dynamically using both combatants' attack and defense attributes, with attack combo count scaling the final damage.</p>
+            <p>Weapon collision is controlled through animation notifies. Enemy AI uses behaviour trees, perception, and custom C++ tasks and services. Data assets and linked animation layers keep data configurable and decoupled.</p>
+            <hr class="case-rule">
+            <h2 class="case-features-title">Features</h2>
+            <ul class="case-features">
+                <li>Gameplay Ability System — abilities, effects, attributes, and gameplay tags</li>
+                <li>Dynamic damage calculation with combo scaling</li>
+                <li>Light and heavy attacks with weapon collision and hit tracking</li>
+                <li>Enemy AI — behaviour trees, perception, and custom C++ nodes</li>
+                <li>Hit reactions, hit pause, and death abilities</li>
+                <li>Data-driven abilities and linked animation layers</li>
+            </ul>
+            <div class="case-links">
+                <a class="btn btn--primary" href="https://github.com/buggycww/RPG-Warrior" target="_blank" rel="noopener">Source code on GitHub <span class="btn-icon">↗</span></a>
+                <a class="btn" href="../work.html">All projects <span class="btn-icon">←</span></a>
+            </div>
         </div>
-      </div>
 
-      <div class="case-shots">
-        <div class="case-shot case-shot--filler" aria-hidden="true"><span>01 / Combat</span></div>
-        <div class="case-shot case-shot--filler" aria-hidden="true"><span>02 / Combo</span></div>
-        <div class="case-shot case-shot--filler" aria-hidden="true"><span>03 / Boss</span></div>
-      </div>
+        <div class="case-media">
+            <div class="case-video" data-youtube="R6YH03HdMvk" data-youtube-title="RPG Warrior gameplay">
+                <iframe src="https://www.youtube.com/embed/R6YH03HdMvk?rel=0&amp;modestbranding=1&amp;playsinline=1"
+                        title="RPG Warrior gameplay"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="case-shots">
+            <img class="case-shot" src="../assets/img/rpg-warrior-shot-01.png" alt="rpg-warrior enemy crowding, strafing, attacking" width="960" height="823" loading="lazy">
+            <img class="case-shot" src="../assets/img/rpg-warrior-shot-02.png" alt="rpg-warrior enemy damage react" width="960" height="823" loading="lazy">
+            <img class="case-shot" src="../assets/img/rpg-warrior-shot-03.png" alt="rpg-warrior enemy death" width="960" height="823" loading="lazy">
+        </div>
     </div>
 
     <div class="case-next">
       <div>
-        <p>Back to the beginning / 01</p>
-        <a href="ecoworld.html">EcoWorld →</a>
+        <p>Next project / 11</p>
+        <a href="omamak.html">Omamak →</a>
       </div>
-      <a class="project-arrow" href="ecoworld.html" aria-label="Next project: EcoWorld">↗</a>
+      <a class="project-arrow" href="omamak.html" aria-label="Next project: Omamak">↗</a>
     </div>
   </main>
 

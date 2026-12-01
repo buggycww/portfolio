@@ -41,7 +41,7 @@
 
   <main id="main">
     <header class="case-hero">
-      <p class="eyebrow">Project / 11 · Systems &amp; benchmarking</p>
+      <p class="eyebrow">Project / 12 · Systems &amp; benchmarking</p>
       <h1 class="case-title">Linked-List Visualiser</h1>
       <dl class="case-meta">
         <div><dt>Role</dt><dd>Solo</dd></div>
@@ -52,40 +52,48 @@
       </dl>
     </header>
 
-    <div class="case-split case-split--no-video">
-      <div class="case-text">
-        <p class="lede">A doubly linked list with a node pool, and a visualiser that proves it. Same list, two allocators, one benchmark.</p>
-        <p>The pooled version takes every node from one contiguous array and hands them out from a free list, so allocation never touches malloc. The visualiser shows the list and the pool side by side while you insert and delete.</p>
-        <p>The benchmark ran 100,000 insertions and 100,000 deletions per trial across ten trials. Inserts came out 9.88× faster, deletes 2.00× faster, and the max/mean spread narrowed from 2.6% to 1.3% — the frame-time predictability that matters more than the average.</p>
-        <hr class="case-rule">
-        <h2 class="case-features-title">Features</h2>
-        <ul class="case-features">
-          <li>Doubly linked list, written from scratch</li>
-          <li>Node pool allocator with a free list</li>
-          <li>9.88× faster inserts than new/delete</li>
-          <li>2.00× faster deletes on the same workload</li>
-          <li>Tighter spread — 2.6% down to 1.3%, so fewer spikes</li>
-          <li>Live visualiser for the list and the pool</li>
-        </ul>
-        <div class="case-links">
-          <a class="btn btn--primary" href="https://github.com/buggycww/linkedlist-visualiser" target="_blank" rel="noopener">Source code on GitHub <span class="btn-icon">↗</span></a>
-          <a class="btn" href="../work.html">All projects <span class="btn-icon">←</span></a>
+    <div class="case-split">
+        <div class="case-text">
+            <p class="lede">A doubly linked list with a node pool and SFML visualiser.</p>
+            <p>The pooled version takes every node from one contiguous array and hands them out from a free list, so allocation never touches malloc. The visualiser shows the list and the pool side by side while you insert and delete.</p>
+            <p>The benchmark ran 100,000 insertions and 100,000 deletions per trial across ten trials. Inserts came out 9.88× faster, deletes 2.00× faster, and the max/mean spread narrowed from 2.6% to 1.3%.</p>
+            <hr class="case-rule">
+            <h2 class="case-features-title">Features</h2>
+            <ul class="case-features">
+                <li>Doubly linked list, written from scratch</li>
+                <li>Node pool allocator with a free list</li>
+                <li>9.88× faster inserts than new/delete</li>
+                <li>2.00× faster deletes on the same workload</li>
+                <li>Tighter spread — 2.6% down to 1.3%, so fewer spikes</li>
+                <li>Live visualiser for the list and the pool</li>
+            </ul>
+            <div class="case-links">
+                <a class="btn btn--primary" href="https://github.com/buggycww/linkedlist-visualiser" target="_blank" rel="noopener">Source code on GitHub <span class="btn-icon">↗</span></a>
+                <a class="btn" href="../work.html">All projects <span class="btn-icon">←</span></a>
+            </div>
         </div>
-      </div>
 
-      <div class="case-shots">
-        <img class="case-shot" src="../assets/img/yt/cpp-linkedlist-1.jpg" alt="The pooled linked list visualiser" width="960" height="593" loading="lazy">
-        <img class="case-shot" src="../assets/img/yt/cpp-linkedlist-2.jpg" alt="Nodes being taken from the pool" width="960" height="593" loading="lazy">
-        <img class="case-shot" src="../assets/img/yt/cpp-linkedlist-3.jpg" alt="The list after a run of insertions" width="960" height="593" loading="lazy">
-      </div>
+        <div class="case-media">
+            <div class="case-gif.rect">
+                <img src="../assets/video/linkedlist-visualiser.gif"
+                     alt="Linked list visualiser"
+                     aria-label="linked list visualiser">
+            </div>
+        </div>
+
+        <div class="case-shots">
+            <img class="case-shot" src="../assets/img/yt/cpp-linkedlist-1.jpg" alt="The pooled linked list visualiser" width="960" height="593" loading="lazy">
+            <img class="case-shot" src="../assets/img/yt/cpp-linkedlist-2.jpg" alt="Nodes being taken from the pool" width="960" height="593" loading="lazy">
+            <img class="case-shot" src="../assets/img/yt/cpp-linkedlist-3.jpg" alt="The list after a run of insertions" width="960" height="593" loading="lazy">
+        </div>
     </div>
 
     <div class="case-next">
       <div>
-        <p>Next project / 12</p>
-        <a href="warrior-rpg.html">Warrior RPG →</a>
+        <p>Back to the beginning / 01</p>
+        <a href="ecoworld.html">EcoWorld →</a>
       </div>
-      <a class="project-arrow" href="warrior-rpg.html" aria-label="Next project: Warrior RPG">↗</a>
+      <a class="project-arrow" href="ecoworld.html" aria-label="Next project: EcoWorld">↗</a>
     </div>
   </main>
 

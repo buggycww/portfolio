@@ -2416,7 +2416,7 @@ ol {
 .case-features li::before {
   content: "◆";
   position: absolute;
-  top: 1px;
+  top: 6px;
   left: 2px;
   color: var(--green);
   font-size: 7px;
@@ -2464,6 +2464,7 @@ ol {
   display: grid;
   gap: 14px;
   align-content: start;
+  justify-items: center;
 }
 
 .case-video {
@@ -2473,6 +2474,32 @@ ol {
   border: 1px solid var(--line);
   background: #000;
   box-shadow: 0 26px 70px rgba(0, 0, 0, 0.42);
+}
+
+.case-gif {
+    position: relative;
+    aspect-ratio: 8 / 6;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    background: #000;
+    box-shadow: 0 26px 70px rgba(0, 0, 0, 0.42);
+}
+
+.case-gif img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.case-gif.sqr {
+    aspect-ratio: 8 / 6;
+}
+
+.case-gif.rect {
+    aspect-ratio: 12 / 7;
 }
 
 .case-video iframe,

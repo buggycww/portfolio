@@ -3,24 +3,16 @@
   "WorkspaceRootPath": "C:\\Projects\\portfolio\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\portfolio\\work\\warrior-rpg.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:work\\warrior-rpg.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\portfolio\\work\\everything-is-against-you.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:work\\everything-is-against-you.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\portfolio\\work\\2d-shooter.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:work\\2d-shooter.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\portfolio\\work\\dj-dash.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:work\\dj-dash.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\portfolio\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Projects\\portfolio\\assets\\img\\everything-wide.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\img\\everything-wide.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,66 +30,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "everything-wide.jpg",
-              "DocumentMoniker": "C:\\Projects\\portfolio\\assets\\img\\everything-wide.jpg",
-              "RelativeDocumentMoniker": "assets\\img\\everything-wide.jpg",
-              "ToolTip": "C:\\Projects\\portfolio\\assets\\img\\everything-wide.jpg",
-              "RelativeToolTip": "assets\\img\\everything-wide.jpg",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-11-27T07:15:23.631Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "everything-is-against-you.html",
               "DocumentMoniker": "C:\\Projects\\portfolio\\work\\everything-is-against-you.html",
               "RelativeDocumentMoniker": "work\\everything-is-against-you.html",
               "ToolTip": "C:\\Projects\\portfolio\\work\\everything-is-against-you.html",
               "RelativeToolTip": "work\\everything-is-against-you.html",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAEgAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAFEAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-11-27T06:57:15.391Z",
+              "WhenOpened": "2026-12-01T09:12:52.262Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "2d-shooter.html",
-              "DocumentMoniker": "C:\\Projects\\portfolio\\work\\2d-shooter.html",
-              "RelativeDocumentMoniker": "work\\2d-shooter.html",
-              "ToolTip": "C:\\Projects\\portfolio\\work\\2d-shooter.html",
-              "RelativeToolTip": "work\\2d-shooter.html",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAhwEgAAACsAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "warrior-rpg.html",
+              "DocumentMoniker": "C:\\Projects\\portfolio\\work\\warrior-rpg.html",
+              "RelativeDocumentMoniker": "work\\warrior-rpg.html",
+              "ToolTip": "C:\\Projects\\portfolio\\work\\warrior-rpg.html",
+              "RelativeToolTip": "work\\warrior-rpg.html",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFEAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-11-27T06:56:56.497Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "style.css",
-              "DocumentMoniker": "C:\\Projects\\portfolio\\css\\style.css",
-              "RelativeDocumentMoniker": "css\\style.css",
-              "ToolTip": "C:\\Projects\\portfolio\\css\\style.css",
-              "RelativeToolTip": "css\\style.css",
-              "ViewState": "AgIAAK4JAAAAAAAAAAAhwMMJAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-27T06:47:51.126Z",
+              "WhenOpened": "2026-12-01T08:45:40.015Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "dj-dash.html",
-              "DocumentMoniker": "C:\\Projects\\portfolio\\work\\dj-dash.html",
-              "RelativeDocumentMoniker": "work\\dj-dash.html",
-              "ToolTip": "C:\\Projects\\portfolio\\work\\dj-dash.html",
-              "RelativeToolTip": "work\\dj-dash.html",
-              "ViewState": "AgIAADwAAAAAAAAAAAAhwDkAAAB6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-11-27T06:44:23.349Z",
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Projects\\portfolio\\css\\style.css",
+              "RelativeDocumentMoniker": "css\\style.css",
+              "ToolTip": "C:\\Projects\\portfolio\\css\\style.css",
+              "RelativeToolTip": "css\\style.css",
+              "ViewState": "AgIAAJYJAAAAAAAAAAAUwKIJAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-27T06:47:51.126Z",
               "EditorCaption": ""
             }
           ]
