@@ -1,9 +1,11 @@
 {
   "ExpandedNodes": [
     "",
+    "\\assets",
+    "\\assets\\img",
     "\\css",
     "\\work"
   ],
-  "SelectedNode": "\\work\\everything-is-against-you.html",
+  "SelectedNode": "\\assets\\img\\rpg-warrior-shot-02.png",
   "PreviewInSolutionExplorer": false
 }

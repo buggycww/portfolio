@@ -2469,6 +2469,7 @@ ol {
 
 .case-video {
   position: relative;
+  width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -2478,6 +2479,7 @@ ol {
 
 .case-gif {
     position: relative;
+    width: 100%;
     aspect-ratio: 8 / 6;
     overflow: hidden;
     display: grid;
