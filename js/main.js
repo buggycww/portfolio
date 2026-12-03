@@ -98,7 +98,8 @@
      YouTube fallback
      A YouTube embed opened from disk has no valid origin and fails with
      error 153, so replace it with a poster that links out instead. Served
-     over http(s) the real player stays.
+     over http(s) the real player stays. A Short comes back from i.ytimg.com
+     as a three-panel thumbnail, so a page can name its own poster.
      --------------------------------------------------------------------- */
 
   if (window.location.protocol === "file:") {
@@ -106,11 +107,14 @@
       const id = frame.getAttribute("data-youtube");
       if (!id) return;
       const label = frame.getAttribute("data-youtube-title") || "Video";
+      const poster =
+        frame.getAttribute("data-youtube-poster") ||
+        "https://i.ytimg.com/vi/" + id + "/maxresdefault.jpg";
 
       frame.innerHTML =
         '<a class="case-video-link" href="https://www.youtube.com/watch?v=' + id +
         '" target="_blank" rel="noopener">' +
-        '<img src="https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg" alt="">' +
+        '<img src="' + poster + '" alt="">' +
         '<span class="case-video-play" aria-hidden="true">▶</span>' +
         '<span class="case-video-note">' + label + " — watch on YouTube ↗</span>" +
         "</a>";
@@ -210,13 +214,14 @@
   }
 
   const filterBar = document.querySelector(".filter-bar");
-  const archiveGrid = document.querySelector(".archive-grid");
-  const filterCount = document.querySelector(".filter-count");
+  const archiveSection = filterBar ? filterBar.closest(".archive-section") : null;
 
-  if (filterBar && archiveGrid) {
+  if (filterBar && archiveSection) {
     const buttons = Array.from(filterBar.querySelectorAll(".filter-btn"));
-    const cards = Array.from(archiveGrid.querySelectorAll("[data-category]"));
-    const empty = archiveGrid.querySelector(".archive-empty");
+    const cards = Array.from(archiveSection.querySelectorAll("[data-category]"));
+    const groups = Array.from(archiveSection.querySelectorAll(".archive-group"));
+    const filterCount = filterBar.querySelector(".filter-count");
+    const empty = archiveSection.querySelector(".archive-empty");
 
     function applyFilter(filter) {
       let shown = 0;
@@ -225,6 +230,16 @@
         const visible = filter === "all" || categories.includes(filter);
         card.hidden = !visible;
         if (visible) shown += 1;
+      });
+
+      // A category block only earns its heading when something is left in it.
+      groups.forEach((group) => {
+        const visible = Array.from(group.querySelectorAll("[data-category]")).filter(
+          (card) => !card.hidden
+        ).length;
+        group.hidden = visible === 0;
+        const count = group.querySelector(".archive-group-count");
+        if (count) count.textContent = visible;
       });
 
       if (filterCount) {

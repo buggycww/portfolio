@@ -2741,3 +2741,61 @@ ol {
     max-width: 68ch;
   }
 }
+
+/* ==========================================================================
+   Animation & modelling pages
+   Same rail as the game case studies: video across the top, description on
+   the left, stills stacked on the right.
+   ========================================================================== */
+
+/* Portrait renders sit two-up so the rail stays as tall as the usual column
+   of landscape stills. Their source images are 9:16, so nothing is cropped. */
+
+.case-shots--portrait {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.case-shots--portrait .case-shot {
+  aspect-ratio: 9 / 16;
+}
+
+/* Archive groups — one block of cards per category */
+
+.archive-group {
+  margin-top: clamp(24px, 3.2vw, 36px);
+}
+
+.archive-group + .archive-group {
+  margin-top: clamp(38px, 5vw, 62px);
+}
+
+.archive-group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.archive-group-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1.8vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.archive-group-count {
+  color: var(--muted-2);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.archive-group .archive-grid {
+  margin-top: 20px;
+}

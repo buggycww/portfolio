@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects — Renee Chin</title>
-  <meta name="description" content="Games, professional work, and tools by Renee Chin, a gameplay programmer in Malaysia.">
+  <meta name="description" content="Games, animation, 3D modelling, and tools by Renee Chin, a gameplay programmer in Malaysia.">
   <meta name="theme-color" content="#0e0d12">
   <meta property="og:title" content="Projects — Renee Chin">
-  <meta property="og:description" content="Games, professional work, and tools.">
+  <meta property="og:description" content="Games, animation, 3D modelling, and tools.">
   <meta property="og:image" content="assets/og.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -45,11 +45,7 @@
       <div class="archive-intro">
         <h1>Projects</h1>
         <div>
-          <p>
-            Personal, team, and professional projects. Gameplay programming, tools, and a few
-            smaller games.
-          </p>
-          <div class="archive-count"><b>12</b> projects · updated Nov 2026</div>
+          <div class="archive-count"><b>20</b> projects · updated Dec 2026</div>
         </div>
       </div>
     </section>
@@ -58,169 +54,304 @@
       <div class="filter-bar" role="group" aria-label="Filter projects">
         <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="filter-btn" type="button" data-filter="games" aria-pressed="false">Games</button>
-        <button class="filter-btn" type="button" data-filter="professional" aria-pressed="false">Professional</button>
         <button class="filter-btn" type="button" data-filter="tools" aria-pressed="false">Tools</button>
+        <button class="filter-btn" type="button" data-filter="anim2d" aria-pressed="false">2D Animation</button>
+        <button class="filter-btn" type="button" data-filter="modeling" aria-pressed="false">3D Modeling</button>
+        <button class="filter-btn" type="button" data-filter="anim3d" aria-pressed="false">3D Animation</button>
         <span class="filter-spacer"></span>
-        <span class="filter-count" aria-live="polite">12 projects</span>
+        <span class="filter-count" aria-live="polite">20 projects</span>
       </div>
 
-      <div class="archive-grid">
-        <a class="project-card archive-card" href="work/ecoworld.html" data-category="games" data-reveal>
-          <div class="project-media">
-            <img src="assets/img/ecoworld-shot-03.jpg" alt="EcoWorld mixed-reality ecology game" width="720" height="500" loading="lazy">
-            <span class="card-badge card-badge--primary">National 2nd Runner-Up</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Solo final-year project</span><span class="meta-accent">Unity · MR</span></div>
-            <h2 class="project-title">EcoWorld</h2>
-            <p class="project-desc">A mixed-reality ecology game for Meta Quest 3. Weather, animals, and disasters affect each other.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/2d-shooter.html" data-category="games" data-reveal data-delay="1">
-          <div class="project-media">
-            <img src="assets/img/2d-shooter.png" alt="2D-Shooter gameplay still" width="1600" height="900" loading="lazy">
-            <span class="card-badge card-badge--left">C++17 / SDL3</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Personal</span><span class="meta-accent">C++ · Custom engine</span></div>
-            <h2 class="project-title">2D-Shooter</h2>
-            <p class="project-desc">A 2D action platformer built from scratch in C++ and SDL3. Collision, tilemaps, animation, and audio.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/misled.html" data-category="games" data-reveal>
-          <div class="project-media">
-            <img src="assets/img/misled.jpg" alt="The Misled title screen" width="1200" height="720" loading="lazy">
-            <span class="card-badge">Unreal Engine</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Team project</span><span class="meta-accent">UE5 · Soulslike</span></div>
-            <h2 class="project-title">The Misled</h2>
-            <p class="project-desc">A souls-like action RPG. I worked on chainable attacks, shield behaviour, and the final boss.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/octree-visualiser.html" data-category="tools" data-reveal data-delay="2">
-          <div class="project-media">
-            <img src="assets/img/octree-shot-02.jpg" alt="Octree visualiser showing the player's active cell and stored boxes" width="1906" height="1072" loading="lazy">
-            <span class="card-badge">C++20 / raylib</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Systems</span><span class="meta-accent">C++ · 3D spatial partitioning</span></div>
-            <h2 class="project-title">Octree Visualiser</h2>
-            <p class="project-desc">A 3D octree for spatial partitioning, with a raylib window that draws the cell the player is in and every box it stores.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/everything-is-against-you.html" data-category="games" data-reveal data-delay="1">
-          <div class="project-media">
-            <img src="assets/img/everything-is-against-you-shot-01.png" alt="Everything is Against You home screen" width="800" height="500" loading="lazy">
-            <span class="card-badge">Jam Game</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Solo</span><span class="meta-accent">Unity · Game Jam</span></div>
-            <h2 class="project-title">Everything is Against You</h2>
-            <p class="project-desc">A 2D puzzle-adventure made solo for Brackeys Game Jam 2026.2.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/veils-of-forgotten-power.html" data-category="games" data-reveal data-delay="1">
-          <div class="project-media">
-            <img src="assets/img/yt/veils-of-forgotten-power-2.png" alt="Veils of Forgotten Power gameplay" width="1280" height="720" loading="lazy">
-            <span class="card-badge card-badge--left">Unity</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2024 · Team project</span><span class="meta-accent">Unity · Action Adventure</span></div>
-            <h2 class="project-title">Veils of Forgotten Power</h2>
-            <p class="project-desc">A 3D open-world RPG with inventory, branching dialogue, and a multi-phase boss.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/once-upon-a-ball.html" data-category="games" data-reveal data-delay="2">
-          <div class="project-media">
-            <img src="assets/img/once-upon-a-ball.jpg" alt="Once Upon a Ball gameplay" width="1280" height="720" loading="lazy">
-            <span class="card-badge">Unreal Engine</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Solo</span><span class="meta-accent">UE5 · Adventure</span></div>
-            <h2 class="project-title">Once Upon a Ball</h2>
-            <p class="project-desc">An adventure game where you roll through reimagined fairytale worlds. First chapter: Sleeping Beauty.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/dj-dash.html" data-category="games" data-reveal>
-          <div class="project-media">
-            <img src="assets/img/DJ Dash!.png" alt="DJ Dash splash art" width="600" height="996" loading="lazy" style="object-position:center 36%;">
-            <span class="card-badge">Android</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2024 · Solo</span><span class="meta-accent">Unity · Mobile</span></div>
-            <h2 class="project-title">DJ Dash!</h2>
-            <p class="project-desc">A music-themed endless runner with procedural platforms and audio visualisation.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/quadtree-visualiser.html" data-category="tools" data-reveal>
-          <div class="project-media">
-            <img src="assets/img/yt/cpp-quadtree-2.jpg" alt="Quadtree visualiser subdividing space" width="960" height="823" loading="lazy">
-            <span class="card-badge">C++17 / SFML</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Systems</span><span class="meta-accent">C++ · 2D Spatial partitioning</span></div>
-            <h2 class="project-title">Quadtree Visualiser</h2>
-            <p class="project-desc">A point quadtree for 2D spatial partitioning, with a live window for insertions, removals, and range queries.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
-
-        <a class="project-card archive-card" href="work/warrior-rpg.html" data-category="games" data-reveal data-delay="1">
+      <div class="archive-group">
+        <div class="archive-group-head">
+          <h2>Games &amp; tools</h2>
+          <span class="archive-group-count">12</span>
+        </div>
+        <div class="archive-grid">
+          <a class="project-card archive-card" href="work/ecoworld.html" data-category="games" data-reveal>
             <div class="project-media">
-                <img src="assets/img/rpg-warrior-shot-02.png" alt="RPG Warrior gameplay" width="1200" height="675" loading="lazy">
-                <span class="card-badge">Unreal Engine</span>
+              <img src="assets/img/ecoworld-shot-03.jpg" alt="EcoWorld mixed-reality ecology game" width="720" height="500" loading="lazy">
+              <span class="card-badge card-badge--primary">National 2nd Runner-Up</span>
             </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Personal</span><span class="meta-accent">UE5 · C++ · GAS</span></div>
-            <h2 class="project-title">RPG Warrior</h2>
-            <p class="project-desc">A third-person action RPG in Unreal Engine 5: Gameplay Ability System abilities, attribute-driven damage, and enemy AI.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Solo final-year project</span><span class="meta-accent">Unity · MR</span></div>
+              <h2 class="project-title">EcoWorld</h2>
+              <p class="project-desc">A mixed-reality ecology game for Meta Quest 3. Weather, animals, and disasters affect each other.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
 
-        <a class="project-card archive-card" href="work/omamak.html" data-category="games" data-reveal>
-          <div class="project-media">
-            <img src="assets/img/omamak.jpg" alt="Omamak cover art" width="1200" height="675" loading="lazy">
-            <span class="card-badge">Jam game</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Team project</span><span class="meta-accent">Unity · Game Jam</span></div>
-            <h2 class="project-title">Omamak</h2>
-            <p class="project-desc">A 2D cooking game about a Malaysian mamak stall, made for Merdeka Jam 2026. I worked on systems and gameplay.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
+          <a class="project-card archive-card" href="work/2d-shooter.html" data-category="games" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/2d-shooter.png" alt="2D-Shooter gameplay still" width="1600" height="900" loading="lazy">
+              <span class="card-badge card-badge--left">C++17 / SDL3</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Personal</span><span class="meta-accent">C++ · Custom engine</span></div>
+              <h2 class="project-title">2D-Shooter</h2>
+              <p class="project-desc">A 2D action platformer built from scratch in C++ and SDL3. Collision, tilemaps, animation, and audio.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
 
-        <a class="project-card archive-card" href="work/linkedlist-visualiser.html" data-category="tools" data-reveal data-delay="1">
-          <div class="project-media">
-            <img src="assets/img/yt/cpp-linkedlist-2.jpg" alt="Pooled linked list visualiser" width="960" height="593" loading="lazy">
-            <span class="card-badge card-badge--left">C++17 / SFML</span>
-          </div>
-          <div class="project-body">
-            <div class="project-meta"><span>2026 · Systems</span><span class="meta-accent">C++ · Data Structures · Pooling</span></div>
-            <h2 class="project-title">Linked-List Visualiser</h2>
-            <p class="project-desc">A doubly linked list with a node pool allocator, benchmarked against new and delete: 9.88× faster inserts.</p>
-            <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
-          </div>
-        </a>
+          <a class="project-card archive-card" href="work/misled.html" data-category="games" data-reveal>
+            <div class="project-media">
+              <img src="assets/img/misled.jpg" alt="The Misled title screen" width="1200" height="720" loading="lazy">
+              <span class="card-badge">Unreal Engine</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Team project</span><span class="meta-accent">UE5 · Soulslike</span></div>
+              <h2 class="project-title">The Misled</h2>
+              <p class="project-desc">A souls-like action RPG. I worked on chainable attacks, shield behaviour, and the final boss.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
 
+          <a class="project-card archive-card" href="work/octree-visualiser.html" data-category="tools" data-reveal data-delay="2">
+            <div class="project-media">
+              <img src="assets/img/octree-shot-02.jpg" alt="Octree visualiser showing the player's active cell and stored boxes" width="1906" height="1072" loading="lazy">
+              <span class="card-badge">C++20 / raylib</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Systems</span><span class="meta-accent">C++ · 3D spatial partitioning</span></div>
+              <h2 class="project-title">Octree Visualiser</h2>
+              <p class="project-desc">A 3D octree for spatial partitioning, with a raylib window that draws the cell the player is in and every box it stores.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/everything-is-against-you.html" data-category="games" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/everything-is-against-you-shot-01.png" alt="Everything is Against You home screen" width="800" height="500" loading="lazy">
+              <span class="card-badge">Jam Game</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Solo</span><span class="meta-accent">Unity · Game Jam</span></div>
+              <h2 class="project-title">Everything is Against You</h2>
+              <p class="project-desc">A 2D puzzle-adventure made solo for Brackeys Game Jam 2026.2.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/veils-of-forgotten-power.html" data-category="games" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/yt/veils-of-forgotten-power-2.png" alt="Veils of Forgotten Power gameplay" width="1280" height="720" loading="lazy">
+              <span class="card-badge card-badge--left">Unity</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2024 · Team project</span><span class="meta-accent">Unity · Action Adventure</span></div>
+              <h2 class="project-title">Veils of Forgotten Power</h2>
+              <p class="project-desc">A 3D open-world RPG with inventory, branching dialogue, and a multi-phase boss.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/once-upon-a-ball.html" data-category="games" data-reveal data-delay="2">
+            <div class="project-media">
+              <img src="assets/img/once-upon-a-ball.jpg" alt="Once Upon a Ball gameplay" width="1280" height="720" loading="lazy">
+              <span class="card-badge">Unreal Engine</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Solo</span><span class="meta-accent">UE5 · Adventure</span></div>
+              <h2 class="project-title">Once Upon a Ball</h2>
+              <p class="project-desc">An adventure game where you roll through reimagined fairytale worlds. First chapter: Sleeping Beauty.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/dj-dash.html" data-category="games" data-reveal>
+            <div class="project-media">
+              <img src="assets/img/DJ Dash!.png" alt="DJ Dash splash art" width="600" height="996" loading="lazy" style="object-position:center 36%;">
+              <span class="card-badge">Android</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2024 · Solo</span><span class="meta-accent">Unity · Mobile</span></div>
+              <h2 class="project-title">DJ Dash!</h2>
+              <p class="project-desc">A music-themed endless runner with procedural platforms and audio visualisation.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/quadtree-visualiser.html" data-category="tools" data-reveal>
+            <div class="project-media">
+              <img src="assets/img/yt/cpp-quadtree-2.jpg" alt="Quadtree visualiser subdividing space" width="960" height="823" loading="lazy">
+              <span class="card-badge">C++17 / SFML</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Systems</span><span class="meta-accent">C++ · 2D Spatial partitioning</span></div>
+              <h2 class="project-title">Quadtree Visualiser</h2>
+              <p class="project-desc">A point quadtree for 2D spatial partitioning, with a live window for insertions, removals, and range queries.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/warrior-rpg.html" data-category="games" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/rpg-warrior-shot-02.png" alt="RPG Warrior gameplay" width="1200" height="675" loading="lazy">
+              <span class="card-badge">Unreal Engine</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Personal</span><span class="meta-accent">UE5 · C++ · GAS</span></div>
+              <h2 class="project-title">RPG Warrior</h2>
+              <p class="project-desc">A third-person action RPG in Unreal Engine 5: Gameplay Ability System abilities, attribute-driven damage, and enemy AI.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/omamak.html" data-category="games" data-reveal>
+            <div class="project-media">
+              <img src="assets/img/omamak.jpg" alt="Omamak cover art" width="1200" height="675" loading="lazy">
+              <span class="card-badge">Jam game</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Team project</span><span class="meta-accent">Unity · Game Jam</span></div>
+              <h2 class="project-title">Omamak</h2>
+              <p class="project-desc">A 2D cooking game about a Malaysian mamak stall, made for Merdeka Jam 2026. I worked on systems and gameplay.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/linkedlist-visualiser.html" data-category="tools" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/yt/cpp-linkedlist-2.jpg" alt="Pooled linked list visualiser" width="960" height="593" loading="lazy">
+              <span class="card-badge card-badge--left">C++17 / SFML</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2026 · Systems</span><span class="meta-accent">C++ · Data Structures · Pooling</span></div>
+              <h2 class="project-title">Linked-List Visualiser</h2>
+              <p class="project-desc">A doubly linked list with a node pool allocator, benchmarked against new and delete: 9.88× faster inserts.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="archive-group">
+        <div class="archive-group-head">
+          <h2>2D Animation</h2>
+          <span class="archive-group-count">2</span>
+        </div>
+        <div class="archive-grid">
+          <a class="project-card archive-card" href="work/tomato-and-the-magic-door.html" data-category="anim2d" data-reveal>
+            <div class="project-media">
+              <img src="assets/img/anim/tomato-and-the-magic-door.png" alt="Tomato and the Magic Door animation still" width="901" height="506" loading="lazy">
+              <span class="card-badge">Adobe Animate</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2024 ·Team project</span><span class="meta-accent">Adobe Animate · 2D Animation</span></div>
+              <h2 class="project-title">Tomato and the Magic Door</h2>
+              <p class="project-desc">A tomato accidentally enters the human world, struggles to fit in, and eventually finds her way back home.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/life-of-an-npc.html" data-category="anim2d" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/anim/life-of-an-npc.png" alt="The Life of an NPC animation still" width="824" height="462" loading="lazy">
+              <span class="card-badge">Adobe Animate</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2024 · Team project</span><span class="meta-accent">Adobe Animate · 2D Animation</span></div>
+              <h2 class="project-title">The Life of an NPC</h2>
+              <p class="project-desc">A player and a fairy NPC inside a game, until a spilled cup of coffee glitches the world apart.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="archive-group">
+        <div class="archive-group-head">
+          <h2>3D Modeling</h2>
+          <span class="archive-group-count">3</span>
+        </div>
+        <div class="archive-grid">
+          <a class="project-card archive-card" href="work/flower-fairy.html" data-category="modeling" data-reveal>
+            <div class="project-media">
+              <img src="assets/img/anim/flower-fairy.jpg" alt="Flower Fairy 3D model render" width="960" height="540" loading="lazy">
+              <span class="card-badge">Autodesk Maya</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025 ·Solo</span><span class="meta-accent">Maya · Substance Painter</span></div>
+              <h2 class="project-title">Flower Fairy</h2>
+              <p class="project-desc">A turntable of Rosie, a young, scatter-brained and sweet flower fairy with a wide-eyed, freckled face.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/flower-fairys-home.html" data-category="modeling" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/anim/flower-fairys-home.jpg" alt="Flower Fairy's Home 3D model render" width="864" height="540" loading="lazy">
+              <span class="card-badge">Autodesk Maya</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025 · Solo</span><span class="meta-accent">Maya · Substance Painter</span></div>
+              <h2 class="project-title">Flower Fairy's Home</h2>
+              <p class="project-desc">A fairy's humble abode, built under the petals of a flower and set deep within an enchanted forest.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/study-room.html" data-category="modeling" data-reveal data-delay="2">
+            <div class="project-media">
+              <img src="assets/img/anim/study-room.jpg" alt="Study Room 3D model render" width="1024" height="576" loading="lazy">
+              <span class="card-badge">Autodesk Maya</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025 · Solo</span><span class="meta-accent">Maya</span></div>
+              <h2 class="project-title">Study Room</h2>
+              <p class="project-desc">A study modelled and rendered in Maya, aiming for a professional but comfortably lived-in feel.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="archive-group">
+        <div class="archive-group-head">
+          <h2>3D Animation</h2>
+          <span class="archive-group-count">3</span>
+        </div>
+        <div class="archive-grid">
+          <a class="project-card archive-card" href="work/wings-of-courage.html" data-category="anim3d" data-reveal>
+            <div class="project-media">
+              <img src="assets/img/anim/wings-of-courage.png" alt="Wings of Courage 3D animation still" width="990" height="554" loading="lazy">
+              <span class="card-badge">Autodesk Maya</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025 · Team project</span><span class="meta-accent">Maya · Rigging · 3D Animation</span></div>
+              <h2 class="project-title">Wings of Courage</h2>
+              <p class="project-desc">Three fairies set out to rescue their kidnapped queen. I rigged my own model and animated Rosie.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/run-walk-cycle.html" data-category="anim3d" data-reveal data-delay="1">
+            <div class="project-media">
+              <img src="assets/img/anim/run-walk-cycle.png" alt="Run and walk cycle study in Autodesk Maya" width="825" height="462" loading="lazy">
+              <span class="card-badge">Autodesk Maya</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025 · Solo</span><span class="meta-accent">Maya · 3D Animation</span></div>
+              <h2 class="project-title">Run &amp; Walk Cycle</h2>
+              <p class="project-desc">Joyful and purposeful human cycles, plus a four-legged horse walk and run, each with its own personality.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+
+          <a class="project-card archive-card" href="work/hide-and-seek.html" data-category="anim3d" data-reveal data-delay="2">
+            <div class="project-media">
+              <img src="assets/img/anim/hide-and-seek.png" alt="Hide and Seek 3D animation still" width="826" height="462" loading="lazy">
+              <span class="card-badge">Autodesk Maya</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>2025 · Solo</span><span class="meta-accent">Maya · 3D Animation</span></div>
+              <h2 class="project-title">Hide and Seek</h2>
+              <p class="project-desc">A pair of scissors chases a piece of paper across a desk, playing on their difference in weight and material.</p>
+              <div class="project-foot"><span>View project</span><span class="project-arrow">↗</span></div>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
   </main>
